@@ -50,3 +50,7 @@ Download [EnvBridge.ipynb](https://raw.githubusercontent.com/Unique50101/envbrid
 ## Development
 
 Run `python -m unittest discover -s tests -v`. The project uses the MIT license.
+
+## Related tools
+
+Before migrating a notebook that already fails, use [Notebook Doctor](https://github.com/Unique50101/notebookdoctor) to find the cells to fix first. If you need to rebuild its older Python dependencies, see [Depyore](https://github.com/Unique50101/depyore).
