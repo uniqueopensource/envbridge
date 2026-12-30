@@ -2,7 +2,7 @@
 
 Move a saved Python notebook between Google Colab, Kaggle, Jupyter and VS Code. EnvBridge writes a separate notebook and a cell-by-cell report. Conversion runs locally without executing cells or installing their dependencies.
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb) [![Kaggle demo](https://img.shields.io/badge/Kaggle-Import_demo-1684aa)](https://github.com/uniqueopensource/envbridge/blob/main/README.md#kaggle) [![View notebook](https://img.shields.io/badge/Jupyter-View_demo-e76f00)](https://github.com/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_demo-007ACC)](https://vscode.dev/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb)
+[![Docker](https://img.shields.io/badge/Docker-ready-2496ED?logo=docker&logoColor=white)](https://github.com/uniqueopensource/envbridge/pkgs/container/envbridge) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb) [![Kaggle demo](https://img.shields.io/badge/Kaggle-Import_demo-1684aa)](https://github.com/uniqueopensource/envbridge/blob/main/README.md#kaggle) [![View notebook](https://img.shields.io/badge/Jupyter-View_demo-e76f00)](https://github.com/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_demo-007ACC)](https://vscode.dev/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb)
 
 ## Quick start
 
@@ -19,6 +19,16 @@ This creates `training.kaggle.ipynb`. Python 3.10+ is required. Existing output 
 | Kaggle | /kaggle/input | /kaggle/working |
 | Jupyter | ./data | . |
 | VS Code | ./data | . |
+
+## Run with Docker
+
+No Python needed. From the folder with your notebook:
+
+```sh
+docker run --rm -v "${PWD}:/work" ghcr.io/uniqueopensource/envbridge:0.1.0 training.ipynb --to kaggle
+```
+
+The command is the same in Bash, zsh and PowerShell.
 
 ## What changes
 
