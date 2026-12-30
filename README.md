@@ -56,4 +56,8 @@ Run `python -m unittest discover -s tests -v`. The project uses the MIT license.
 Before migrating a notebook that already fails, use [Notebook Doctor](https://github.com/uniqueopensource/notebookdoctor) to find the cells to fix first. If you need to rebuild its older Python dependencies, see [Depyore](https://github.com/uniqueopensource/depyore).
 
 <!-- CONTRIBUTORS:START -->
+<h2>Contributors <a href="https://github.com/uniqueopensource/envbridge/graphs/contributors"><img src="https://raw.githubusercontent.com/uniqueopensource/envbridge/main/.github/contributors/count.svg" alt="1" height="20" align="top"/></a></h2>
+<p>
+  <a href="https://github.com/KPhanindraReddy" title="KPhanindraReddy"><img src="https://raw.githubusercontent.com/uniqueopensource/envbridge/main/.github/contributors/kphanindrareddy.svg" width="40" height="40" alt="KPhanindraReddy"/></a>
+</p>
 <!-- CONTRIBUTORS:END -->
