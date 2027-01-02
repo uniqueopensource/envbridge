@@ -1,8 +1,52 @@
-# EnvBridge
+<div align="center">
+
+<h1>EnvBridge</h1>
+
+**Move a notebook between Colab, Kaggle, Jupyter and VS Code.**
+
+One command writes a converted copy and a cell-by-cell report.
+
+[Website](https://uniqueoss.com) · [Releases](https://github.com/uniqueopensource/envbridge/releases) · [Issues](https://github.com/uniqueopensource/envbridge/issues)
+
+[![Tests](https://github.com/uniqueopensource/envbridge/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/uniqueopensource/envbridge/actions/workflows/test.yml)
+[![PyPI version](https://img.shields.io/pypi/v/envbridge?logo=pypi&logoColor=white&label=PyPI&color=3775A9)](https://pypi.org/project/envbridge/)
+[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/envbridge?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/envbridge)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb)
+[![Kaggle demo](https://img.shields.io/badge/Kaggle-Import_demo-1684aa)](https://github.com/uniqueopensource/envbridge/blob/main/README.md#kaggle)
+[![View notebook](https://img.shields.io/badge/Jupyter-View_demo-e76f00)](https://github.com/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb)
+[![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_demo-007ACC)](https://vscode.dev/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb)
+[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/envbridge?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/envbridge/stargazers)
+[![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
+
+</div>
+
+**Windows (PowerShell)**
+
+```powershell
+irm https://raw.githubusercontent.com/uniqueopensource/envbridge/main/install.ps1 | iex
+```
+
+**Windows (Command Prompt)**
+
+```bat
+powershell -ExecutionPolicy ByPass -c "irm https://raw.githubusercontent.com/uniqueopensource/envbridge/main/install.ps1 | iex"
+```
+
+**macOS and Linux (Terminal)**
+
+```sh
+curl -fsSL https://raw.githubusercontent.com/uniqueopensource/envbridge/main/install.sh | sh
+```
+
+Works on a computer without Node.js or Python. Everything it needs comes along. Run it again any time to update.
+
+Then run it. If the command is not found, open a new terminal window first.
+
+```sh
+envbridge training.ipynb --to kaggle
+```
 
 Move a saved Python notebook between Google Colab, Kaggle, Jupyter and VS Code. EnvBridge writes a separate notebook and a cell-by-cell report. Conversion runs locally without executing cells or installing their dependencies.
-
-[![Docker pulls](https://img.shields.io/docker/pulls/uniqueoss/envbridge?logo=docker&logoColor=white&label=docker%20pulls&color=2496ED)](https://hub.docker.com/r/uniqueoss/envbridge) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb) [![Kaggle demo](https://img.shields.io/badge/Kaggle-Import_demo-1684aa)](https://github.com/uniqueopensource/envbridge/blob/main/README.md#kaggle) [![View notebook](https://img.shields.io/badge/Jupyter-View_demo-e76f00)](https://github.com/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb) [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_demo-007ACC)](https://vscode.dev/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb)
 
 ## Quick start
 
