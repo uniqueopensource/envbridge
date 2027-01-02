@@ -15,7 +15,6 @@ One command writes a converted copy and a cell-by-cell report.
 [![Kaggle demo](https://img.shields.io/badge/Kaggle-Import_demo-1684aa)](https://github.com/uniqueopensource/envbridge/blob/main/README.md#kaggle)
 [![View notebook](https://img.shields.io/badge/Jupyter-View_demo-e76f00)](https://github.com/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb)
 [![Open in VS Code](https://img.shields.io/badge/VS_Code-Open_demo-007ACC)](https://vscode.dev/github/uniqueopensource/envbridge/blob/main/examples/EnvBridge.ipynb)
-[![GitHub stars](https://img.shields.io/github/stars/uniqueopensource/envbridge?logo=github&label=stars&color=F5B301)](https://github.com/uniqueopensource/envbridge/stargazers)
 [![License](https://img.shields.io/badge/license-MIT-2EA44F)](LICENSE)
 
 </div>
